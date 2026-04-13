@@ -1,3 +1,10 @@
+<img width="325" height="724" alt="Screenshot 2026-04-08 at 12 49 48 PM" src="https://github.com/user-attachments/assets/25eff0f6-4c62-4b57-88ae-c4cbb4893ec3" />
+<img width="325" height="724" alt="Screenshot 2026-04-08 at 12 46 10 PM" src="https://github.com/user-attachments/assets/41cb1fbe-4954-4499-9a53-25c78640f176" />
+<img width="325" height="724" alt="Screenshot 2026-04-08 at 12 46 05 PM" src="https://github.com/user-attachments/assets/0253a9e9-ed90-41ea-a287-721d1a1590ba" />
+<img width="325" height="724" alt="Screenshot 2026-04-08 at 12 42 47 PM" src="https://github.com/user-attachments/assets/7018dcce-d9a0-4a28-bdfa-ea0c1d1a9dea" />
+<img width="325" height="724" alt="Screenshot 2026-04-08 at 12 42 28 PM" src="https://github.com/user-attachments/assets/d449c48f-5ced-4599-aaee-407f3e6f2b11" />
+<img width="325" height="724" alt="Screenshot 2026-04-08 at 12 42 18 PM" src="https://github.com/user-attachments/assets/7e06b723-57d9-4688-9f54-95a452570c31" />
+<img width="462" height="872" alt="Screenshot 2026-04-08 at 12 41 41 PM" src="https://github.com/user-attachments/assets/b3529c2f-e7f1-45e0-a4d5-770071b71ea2" />
 # ⏰ Alarm Timer App
 
 A modern and customizable **Alarm Timer mobile application** built using React Native. This app allows users to create, manage, and trigger alarms with an intuitive and smooth user experience.
